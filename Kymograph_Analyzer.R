@@ -14,10 +14,9 @@ library(ggpubr)
 
 # Import KymoButler summary CSV files
 files <- list.files(
-  path = "~/P00_Final_Project_Data",
+  path = "~/biom5350/P00_Final_Project_Data",
   pattern = "\\.csv$",
-  full.names = TRUE
-)
+  full.names = TRUE)
 
 combined_raw <- files %>%
   map_dfr(~ read_csv(.x, skip = 1) %>%
@@ -103,8 +102,8 @@ write_csv(combined, "results/combined_data.csv")
 #Radial Glia Analysis:
 
 # Set input directories
-tricaine_folder <- "~/P00_Final_Project_Data/Radial Glia/Tricaine"
-miv_folder <- "~/P00_Final_Project_Data/Radial Glia/Tricaine"
+tricaine_folder <- "~/biom5350/P00_Final_Project_Data/Radial Glia/Tricaine"
+miv_folder <- "~/biom5350/P00_Final_Project_Data/Radial Glia/Tricaine"
 
 # Load Tricaine length measurements
 tricaine_files <- list.files(
