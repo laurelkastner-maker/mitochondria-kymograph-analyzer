@@ -9,14 +9,12 @@
 library(tidyverse)
 library(ggpubr)
 
-# Create results folder if it does not already exist
-dir.create("results", showWarnings = FALSE)
 
 # neuropil glia analysis
 
 # Import KymoButler summary CSV files
 files <- list.files(
-  path = "data/motility",
+  path = "~/P00_Final_Project_Data",
   pattern = "\\.csv$",
   full.names = TRUE
 )
@@ -96,11 +94,17 @@ write_csv(file_counts, "results/file_counts.csv")
 write_csv(combined, "results/combined_data.csv")
 
 
+
+
+
+
+
+
 #Radial Glia Analysis:
 
 # Set input directories
-tricaine_folder <- "data/tricaine_length"
-miv_folder <- "data/mivacurium_length"
+tricaine_folder <- "~/P00_Final_Project_Data/Radial Glia/Tricaine"
+miv_folder <- "~/P00_Final_Project_Data/Radial Glia/Tricaine"
 
 # Load Tricaine length measurements
 tricaine_files <- list.files(
@@ -205,4 +209,3 @@ ggplot(mito_fold_change, aes(
   ) +
   theme_classic() +
   theme(legend.position = "none")
-
