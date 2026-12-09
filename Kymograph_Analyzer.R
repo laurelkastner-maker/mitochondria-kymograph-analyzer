@@ -103,7 +103,7 @@ write_csv(combined, "results/combined_data.csv")
 
 # Set input directories
 tricaine_folder <- "~/biom5350/P00_Final_Project_Data/Radial Glia/Tricaine"
-miv_folder <- "~/biom5350/P00_Final_Project_Data/Radial Glia/Tricaine"
+miv_folder <- "~/biom5350/P00_Final_Project_Data/Radial Glia/Mivacurium"
 
 # Load Tricaine length measurements
 tricaine_files <- list.files(
